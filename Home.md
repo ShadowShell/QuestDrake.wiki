@@ -4,7 +4,7 @@ Welcome to the QuestDrake wiki!
 ## H2
 ### H3
 
-106 111 110 104 105 111 106 104 105 112 195 165 106 104 105 111 195 165 081 070
+&#106 &#111 &#110 &#104 &#105 &#111 &#106 &#104 &#105 112 195 165 106 104 105 111 195 165 081 070
 
 1: Player FPS key movement with the following map and standard mouse control
 > * §½	= 
