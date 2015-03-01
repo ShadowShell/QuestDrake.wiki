@@ -17,7 +17,7 @@ Welcome to the QuestDrake wiki!
 * 9	= 
 * 0	= 
 
-* TAB	= Server Info 
+>* TAB	= Server Info 
 * Q	= Lean mechanic
 * W	= Movement Forward
 * E	= Check ammo
@@ -29,7 +29,7 @@ Welcome to the QuestDrake wiki!
 * O	= 
 
 	
-* CAPS	= 
+>* CAPS	= 
 * A	= Movement Left
 * S	= Movement Backward
 * D	= Movement Right
